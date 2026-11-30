@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>آنالیتیکس‌یار | لیست انتظار</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#aaa;--accent:#fff;--border:#2a2a2a;--card:#111}
+body.light{--bg:#fafafa;--fg:#111;--muted:#555;--accent:#000;--border:#e5e5e5;--card:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,Tahoma,"Vazirmatn",sans-serif;background:var(--bg);color:var(--fg);line-height:1.75}
+.container{max-width:800px;margin:auto;padding:1.5rem;text-align:center}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0;border-bottom:1px solid var(--border)}
+.hero{padding:5rem 1rem}
+.hero h1{font-size:2.8rem;margin-bottom:1rem}
+form{display:flex;flex-direction:column;gap:1rem;max-width:380px;margin:2rem auto}
+input{padding:1rem;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--fg)}
+.btn{background:var(--accent);color:var(--bg);padding:1rem;border:none;border-radius:8px;font-weight:600;cursor:pointer}
+.toggle{background:none;border:1px solid var(--border);color:inherit;padding:0.5rem 1rem;border-radius:6px;cursor:pointer}
+footer{padding:2rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<strong>آنالیتیکس‌یار</strong>
+<button class="toggle" id="theme">تم روشن</button>
+</header>
+<section class="hero">
+<h1>داشبورد تحلیل فارسی برای کسب‌وکار</h1>
+<p>به لیست انتظار بپیوندید و اولین کسی باشید که از آنالیتیکس واقعی استفاده می‌کند.</p>
+<form>
+<input type="email" placeholder="ایمیل شما" required>
+<button class="btn" type="submit">عضویت در لیست انتظار</button>
+</form>
+<p style="color:var(--muted);margin-top:1rem">بیش از ۱۲۰ نفر قبلاً ثبت کرده‌اند</p>
+</section>
+<footer>&copy; ۱۴۰۵ آنالیتیکس‌یار</footer>
+</div>
+<script>
+document.getElementById('theme').onclick=function(){document.body.classList.toggle('light');this.textContent=document.body.classList.contains('light')?'تم تیره':'تم روشن'};
+document.querySelector('form').onsubmit=function(e){e.preventDefault();alert('به لیست افزوده شدید!');};
+</script>
+</body>
+</html>
